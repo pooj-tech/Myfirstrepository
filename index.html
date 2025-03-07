@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Positioning Layout and Responsive Webpage Designing with media Queries</title>
+</head>
+<body>
+    <h1>CSS Positioning Layout and Responsive Webpage Designing with media Queries</h1>
+    <p>static: The default position, where elements appear in the order they appear in the document</p>
+    <p>Relative: Elements are positioned relative to their normal position, but can be adjusted using top, right, bottom, and left properties</p>
+    <p>Absolute: Elements are positioned relative to their first positioned parent, and are taken out of the document flow</p>
+    <h2>Difference between fixed and sticky positioning</h2>
+    <p>The key difference between "fixed" and "sticky" positioning is that a fixed element stays in the same spot on the screen regardless of scrolling, while a sticky element behaves like a normal element until it reaches a specified point in the scroll, then "sticks" to the viewport at that position; essentially, fixed elements are always visible in the same spot, while sticky elements only become fixed when scrolling passes a certain point. </p>
+    <header class="fixed-box">Fixed Header (Always Stays on Top)</header>
+
+    <div class="container">
+        <div class="static-box">Static Box (Default Flow)</div>
+        <div class="relative-box">Relative Box (Offset from Normal Position)</div>
+        <div class="absolute-box">Absolute Box (Positioned Inside Relative Container)</div>
+        <div class="sticky-box">Sticky Box (Sticks on Scroll)</div>
+    </div>
+    <h3>Explanation of positioning types:</h3>
+    Static (Default)
+
+    The .static-box follows the normal document flow. <br> <br>
+    
+    Relative-
+
+The .relative-box moves 20px down and 30px right from its normal position while keeping space reserved for it.
+Absolute-
+
+The .absolute-box is placed relative to .container, not the normal document flow.<br> <br>
+It is positioned 20px from the bottom and 20px from the right inside the .container.<br> <br>
+Fixed <br> <br>
+
+The .fixed-box (header) stays fixed at the top, regardless of scrolling.
+Sticky
+
+The .sticky-box behaves like a relatively positioned element but sticks to the top (10px) when scrolling down.
+
+    <footer>Footer Content</footer>
+
+</body>
+</html>
+
+    
+</body>
+</html>
