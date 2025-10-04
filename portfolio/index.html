@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio – MERN Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">
+        <h1>Your Name</h1>
+        <p class="subtitle">MERN Stack Developer</p>
+      </div>
+      <nav class="nav">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h2>Building performant, user‑centric web apps with MERN</h2>
+        <p>Specializing in React UI, Node/Express APIs, MongoDB schema design, and production deployment.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn" href="resume.pdf" target="_blank" rel="noopener">Download Resume</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h3>Featured Projects</h3>
+        <div class="grid projects">
+          <article class="card">
+            <div class="card-media" aria-hidden="true"></div>
+            <div class="card-body">
+              <h4>E‑commerce Web App (MERN)</h4>
+              <p class="meta">Auth, payments, admin dashboard, product catalog</p>
+              <ul>
+                <li>Implemented JWT auth, role‑based access, and secure REST APIs with Express.</li>
+                <li>Built reusable React components and global state with Context/Redux for cart/checkout.</li>
+                <li>Integrated payments (Stripe/PayPal) and order lifecycle; optimized queries with indexes.</li>
+                <li>Deployed to cloud (Render/Vercel/Netlify + MongoDB Atlas) with CI‑ready structure.</li>
+              </ul>
+              <div class="actions">
+                <a class="btn sm" href="#" target="_blank" rel="noopener">Live Demo</a>
+                <a class="btn sm outline" href="#" target="_blank" rel="noopener">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media" aria-hidden="true"></div>
+            <div class="card-body">
+              <h4>Restaurant Website (MERN)</h4>
+              <p class="meta">Menu, reservations, reviews, admin CMS</p>
+              <ul>
+                <li>Designed MongoDB schemas for menu items, bookings, and user reviews with validation.</li>
+                <li>Implemented reservation API with availability checks and email confirmations.</li>
+                <li>Developed responsive React UI with accessible components and image optimization.</li>
+                <li>Added simple CMS for menu/announcement updates; protected admin routes.</li>
+              </ul>
+              <div class="actions">
+                <a class="btn sm" href="#" target="_blank" rel="noopener">Live Demo</a>
+                <a class="btn sm outline" href="#" target="_blank" rel="noopener">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media" aria-hidden="true"></div>
+            <div class="card-body">
+              <h4>To‑Do List App (MERN)</h4>
+              <p class="meta">CRUD, filters, persistence</p>
+              <ul>
+                <li>Built RESTful CRUD endpoints with Express and Mongoose, using lean queries.</li>
+                <li>Created React UI with custom hooks for filtering, sorting, and optimistic updates.</li>
+                <li>Implemented JWT‑based sessions; added rate limiting and input sanitization.</li>
+                <li>Containerized app for consistent local dev; prepared for one‑click deploys.</li>
+              </ul>
+              <div class="actions">
+                <a class="btn sm" href="#" target="_blank" rel="noopener">Live Demo</a>
+                <a class="btn sm outline" href="#" target="_blank" rel="noopener">Source Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section alt">
+      <div class="container">
+        <h3>Skills</h3>
+        <ul class="tags">
+          <li>React</li>
+          <li>Node.js</li>
+          <li>Express</li>
+          <li>MongoDB</li>
+          <li>Mongoose</li>
+          <li>TypeScript/JavaScript</li>
+          <li>REST APIs</li>
+          <li>JWT/Auth</li>
+          <li>Git/GitHub</li>
+          <li>Docker</li>
+          <li>CI/CD</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="container">
+        <h3>Experience & Education</h3>
+        <div class="timeline">
+          <div class="item">
+            <h4>MERN Stack Course</h4>
+            <p>Completed comprehensive MERN curriculum with hands‑on projects.</p>
+          </div>
+          <!-- Add internships, freelance, or education entries here -->
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt">
+      <div class="container">
+        <h3>Contact</h3>
+        <p>Email: <a href="mailto:you@example.com">you@example.com</a> · GitHub: <a href="#" target="_blank" rel="noopener">github.com/yourhandle</a> · LinkedIn: <a href="#" target="_blank" rel="noopener">linkedin.com/in/yourhandle</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Your Name. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
